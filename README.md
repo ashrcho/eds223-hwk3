@@ -1,4 +1,4 @@
-# EDS 223 - Assignment 3 - Prioritizing potential marine aquaculture on the US West Coast
+# EDS 223 - Assignment 3 - Identifying potential marine aquaculture on the US West Coast
 ![Oysters from Cancale, France](https://commons.wikimedia.org/wiki/Special:FilePath/Huitres_Cancale.jpg)
 
 *Photo: Myrabella / Wikimedia Commons, CC BY-SA 3.0*
